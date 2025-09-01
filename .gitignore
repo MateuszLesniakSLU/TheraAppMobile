@@ -1,0 +1,60 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+flutter_*.png
+*.flutter-plugins
+*.flutter-plugins-dependencies
+generated_plugin_registrant.dart
+
+# IntelliJ / Android Studio
+*.iml
+.idea/
+*.ipr
+*.iws
+out/
+
+# VS Code
+.vscode/
+.history/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/google-services.json
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+ios/Runner/GoogleService-Info.plist
+
+# macOS
+macos/Pods/
+macos/.symlinks/
+
+# Web
+web/.firebase/
+firebase-debug.log
+
+# Linux / Windows (desktop)
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+*.swo
+
+# Exported backups
+*.json
+*.csv
